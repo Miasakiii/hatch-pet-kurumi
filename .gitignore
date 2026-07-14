@@ -1,0 +1,9 @@
+# Local workflow, generated intermediates, and planning material
+/work/
+/docs/
+/.codex/
+/.agents/
+
+# QA reports contain local paths and generation records; the distributable
+# package itself remains tracked.
+/outputs/kulumi/qa/
